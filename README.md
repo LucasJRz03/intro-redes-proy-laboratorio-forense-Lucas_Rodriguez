@@ -29,7 +29,8 @@ usuarios.
 
 **Respuesta** Si, se puede ver el usuario y la contraseña de usuario en texto plano.  
 ### Mensaje de entrada
-Le pide al usuario su nombre.
+
+### Le pide al usuario su nombre.
 
 <p align="center">
  <img src="capturas/intro.png" width="400" alt="mensaje de entrada">
@@ -41,9 +42,13 @@ Le pide al usuario su nombre.
  <img src="capturas/nombreusuario.png" width="400" alt="nombre del usuario">
 </p>
 
+### Le pide su contraseña
+
 <p align="center">
  <img src="capturas/pedirContra.png" width="400" alt="contraseña del usuario">
 </p>
+
+### Se muestra la contraseña del usuario
 
 <p align="center">
  <img src="capturas/contraUsuario.png" width="400" alt="contraseña del usuario">
