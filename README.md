@@ -95,7 +95,7 @@ La idea es que para pasarle la mercadería, el verdulero se las va a tirar.
 2. Se llena la caja (el `win` baja): El verdulero se calma un poco y ahí el cliente puede procesar algunas peras para sacarlas de la caja. Ahí le manda el recibo diciendo "che, ahora tengo más espacio" y de nuevo el verdulero se motiva tirandole muchas peras.
 
 <p align="center">
- <img src="capturas/estacion3.png" width="400" alt="captura de la estacion 3">
+ <img src="capturas/estacion3.png" width="600" alt="captura de la estacion 3">
 </p>
 
 _En resumen: El parámetro `win` varía todo el tiempo porque es un freno de mano automático. Sirve para que el servidor nunca mande más información de la que puede procesar tu compu. Baja cuando te quedas sin memoria temporal (`buffer`), y sube de nuevo cuando el sistema hace espacio._
