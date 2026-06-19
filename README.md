@@ -19,21 +19,21 @@ usuarios.
 Le pide al usuario su nombre.
 
 <p align="center">
- <img src="capturas/intro.png" width="500" alt="mensaje de entrada">
+ <img src="capturas/intro.png" width="400" alt="mensaje de entrada">
 </p>
 
 ### Se muestra el nombre de usuario 
 
 <p align="center">
- <img src="capturas/nombreusuario.png" width="500" alt="nombre del usuario">
+ <img src="capturas/nombreusuario.png" width="400" alt="nombre del usuario">
 </p>
 
 <p align="center">
- <img src="capturas/pedirContra.png" width="500" alt="contraseña del usuario">
+ <img src="capturas/pedirContra.png" width="400" alt="contraseña del usuario">
 </p>
 
 <p align="center">
- <img src="capturas/contraUsuario.png" width="500" alt="contraseña del usuario">
+ <img src="capturas/contraUsuario.png" width="400" alt="contraseña del usuario">
 </p>
 
 **Riesgo:** El riesgo es que podes ver datos sensibles como la contraseña del usuario, ya que se envían como texto plano. Así que cualquiera podría capturar el tráfico y robar accesos sin que el cliente o el servidor se den cuenta. Cualquiera con un poco de conocimiento y uso de IA podría hacer Sniffing.
@@ -55,7 +55,7 @@ conexión.
 ## Captura:
 
 <p align="center">
- <img src="capturas/estacion2-datos.png" width="400" alt="captura de la estación 2">
+ <img src="capturas/estacion2-datos.png" width="600" alt="captura de la estación 2">
 </p>
 
 **MSS:** Tiene un valor de MSS (Maximum Segment Size) es de 1460. El MSS indica la cantidad máxima de datos que esta dispuesta a recibir la interfaz en un sólo segmento TCP (excluyendo cualquier tipo de header). La MTU (Maximum Transmission Unit) tiene atado a él a MSS, la relación matemática exacta es de MSS = MTU - (Header`IP` + Header`TCP`). 
@@ -95,7 +95,7 @@ La idea es que para pasarle la mercadería, el verdulero se las va a tirar.
 2. Se llena la caja (el `win` baja): El verdulero se calma un poco y ahí el cliente puede procesar algunas peras para sacarlas de la caja. Ahí le manda el recibo diciendo "che, ahora tengo más espacio" y de nuevo el verdulero se motiva tirandole muchas peras.
 
 <p align="center">
- <img src="capturas/estacion3.png" width="600" alt="captura de la estacion 3">
+ <img src="capturas/estacion3.png" width="700" alt="captura de la estacion 3">
 </p>
 
 _En resumen: El parámetro `win` varía todo el tiempo porque es un freno de mano automático. Sirve para que el servidor nunca mande más información de la que puede procesar tu compu. Baja cuando te quedas sin memoria temporal (`buffer`), y sube de nuevo cuando el sistema hace espacio._
