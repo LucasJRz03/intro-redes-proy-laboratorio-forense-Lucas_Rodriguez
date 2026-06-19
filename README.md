@@ -4,6 +4,19 @@
 
 **Alumno:** Lucas Rodríguez.
 
+_UPDATE:_ 
+**Requisitos Previos:**
+-  Contar con el ambiente de dos Máquinas Virtuales Linux configuradas en modo Bridge (red
+interna funcional).
+- Disponer de los scripts srv_shell.py (ejecutándose en la VM 1) y cli_shell.py (ejecutándose
+en la VM 2) desarrollados en clases anteriores.
+
+**Intrucciones de Laboratorio:** Para iniciar el diagnóstico, abran una terminal secundaria en cualquiera de las dos VM y ejecuten el
+siguiente comando para capturar el tráfico crudo orientado al puerto del servicio:
+- ` sudo tcpdump -i any port 5000 -X -vv -l | tee captura_shell.txt`
+
+_Nota: en mi caso utilice `sudo tcpdump -i any port 5000 -w capturas_shell.pcap` para utilizarlo en wireshark directamente._ 
+
 ## Estación 1: Auditoría de Seguridad e Intercepción de Tráfico ( Sniffing )
 El módulo de autenticación desarrollado en la Fase I procesa las credenciales de acceso de los
 usuarios.
