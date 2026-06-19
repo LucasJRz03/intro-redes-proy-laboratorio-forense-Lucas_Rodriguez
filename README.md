@@ -90,6 +90,7 @@ La idea es que para pasarle la mercadería, el verdulero se las va a tirar.
 
 **2.Respuesta:** No, van cambiando, se achican o aumentan durante la ráfaga de paquetes. Explicando cómo opera el buffer, pero de nuevo con la analogía del verdulero. El Buffer: La compu tiene una memoria temporal donde ataja las cosas antes de procesarlas (la caja del cliente).
 - El parámetro `win`(es como anotar "me queda x espacio en la caja" en el papel para el verdulero), ese número es el parámetro win (Window Size).
+
 **Por qué sube y baja el número?**
 1. El problema es el verdulero, le tira cajas de peras rapidísimo al cliente, una detrás de la otra. Entonces el programa (el comando `cat`) tiene que ir agarrando esas peras de la caja y mostrarlas en la pantalla, pero es medio lento. 
 2. Se llena la caja (el `win` baja): El verdulero se calma un poco y ahí el cliente puede procesar algunas peras para sacarlas de la caja. Ahí le manda el recibo diciendo "che, ahora tengo más espacio" y de nuevo el verdulero se motiva tirandole muchas peras.
